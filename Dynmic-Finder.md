@@ -5,11 +5,13 @@
 
 ```groovy
 List getChanges() { 
-  AuditLogEvent.findAllByClassNameAndPersistedObjectId(this.getClass().getName(), this.id) 
+  AuditLogEvent.findAllByClassNameAndPersistedObjectId(
+                    this.getClass().getName(), this.id) 
 }
 ```
 
 3. Add to your Controller:
+```
 def show = { 
   def domainInst = YourDomain.get(params.id) 
   def domainChanges = domainInst.getChanges() 
