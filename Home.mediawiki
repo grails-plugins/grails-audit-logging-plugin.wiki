@@ -1,3 +1,5 @@
 Welcome to the grails-audit-logging-plugin wiki!
 
 * [[Regression Testing|A note on Regression Testing]]
+
+* [[Dynmic Finder|Dynamic Finder howto to query given object's history]]
