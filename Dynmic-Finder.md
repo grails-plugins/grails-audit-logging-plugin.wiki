@@ -11,7 +11,7 @@ List getChanges() {
 ```
 
 3. Add to your Controller:
-```
+```groovy
 def show = { 
   def domainInst = YourDomain.get(params.id) 
   def domainChanges = domainInst.getChanges() 
