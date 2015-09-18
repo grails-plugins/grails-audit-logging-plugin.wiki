@@ -5,7 +5,7 @@
 
 ```groovy
 List getChanges() { 
-  AuditLogEvent.findAllByClassNameAndPersistedObjectId(this.getClass().getName(),this.id) 
+  AuditLogEvent.findAllByClassNameAndPersistedObjectId(this.getClass().getName(), this.id) 
 }
 ```
 
